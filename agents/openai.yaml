@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fork PR CI"
+  short_description: "Run upstream PR checks on your fork"
+  default_prompt: "Use $fork-pr-ci to open a disposable fork PR for CI from the current Unsloth PR worktree."
